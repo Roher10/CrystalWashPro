@@ -1,0 +1,12 @@
+{
+  "name": "@crystal-wash/shared",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./storage": "./src/storage.js",
+    "./types": "./src/types.js"
+  }
+}
